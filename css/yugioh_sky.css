@@ -69,7 +69,7 @@ hr {
 }
 
 .semibold {
-    font-weight: var(--sf-w-bold);
+    font-weight: var(--nmc-w-bold);
 }
 
 .github {
@@ -88,8 +88,8 @@ hr {
 
 .filters-panel select.form-control,
 .filters-panel select.form-control option {
-    background-color: var(--sf-black);
-    color: var(--sf-fg);
+    background-color: var(--nmc-black);
+    color: var(--nmc-fg);
 }
 
 .well {
@@ -103,15 +103,15 @@ hr {
 
 /* Collection view */
 :root {
-    --ink: var(--sf-fg);
-    --muted: var(--sf-muted);
+    --ink: var(--nmc-fg);
+    --muted: var(--nmc-muted);
     --paper: transparent;
-    --panel: var(--sf-panel);
-    --line: var(--sf-border);
-    --accent: var(--sf-turquoise);
-    --accent-dark: var(--sf-turquoise);
-    --gold: var(--sf-yellow);
-    --title: var(--sf-fg);
+    --panel: var(--nmc-panel);
+    --line: var(--nmc-border);
+    --accent: var(--nmc-turquoise);
+    --accent-dark: var(--nmc-turquoise);
+    --gold: var(--nmc-yellow);
+    --title: var(--nmc-fg);
 }
 
 html {
@@ -123,14 +123,14 @@ body {
 }
 
 .collection-nav {
-    border-bottom: 1px solid var(--sf-yellow);
+    border-bottom: 1px solid var(--nmc-yellow);
     min-height: 68px;
     padding: .75rem 2rem;
 }
 
 .navbar-brand {
     color: var(--title) !important;
-    letter-spacing: calc(.01em + var(--sf-ls-display));
+    letter-spacing: calc(.01em + var(--nmc-ls-display));
 }
 
 .navbar-brand:hover,
@@ -149,7 +149,7 @@ body {
 .filters-panel {
     align-self: flex-start;
     background: rgba(0, 0, 15, .6);
-    border-right: 1px solid var(--sf-border-hud);
+    border-right: 1px solid var(--nmc-border-hud);
     max-height: calc(100vh - 68px);
     overflow-y: auto;
     padding-bottom: 2rem;
@@ -161,20 +161,20 @@ body {
 }
 
 .collection-summary {
-    border-left: 3px solid var(--sf-yellow);
+    border-left: 3px solid var(--nmc-yellow);
     margin: 0 0 1.25rem;
     padding: 1rem 1.1rem 1.1rem;
 }
 
 .summary-label {
     color: var(--accent);
-    font-weight: var(--sf-w-bold);
+    font-weight: var(--nmc-w-bold);
 }
 
 .summary-count {
     color: var(--ink);
     font-size: 2.8rem;
-    font-weight: var(--sf-w-bold);
+    font-weight: var(--nmc-w-bold);
     line-height: 1;
     margin-top: .35rem;
 }
@@ -186,7 +186,7 @@ body {
 
 .summary-meta span {
     color: var(--ink);
-    font-weight: var(--sf-w-bold);
+    font-weight: var(--nmc-w-bold);
 }
 
 .search-wrap {
@@ -235,19 +235,19 @@ body {
     margin-bottom: 1.35rem !important;
 }
 
-.sf-label[data-toggle="collapse"] {
+.nmc-label[data-toggle="collapse"] {
     align-items: center;
     cursor: pointer;
     display: flex;
     justify-content: space-between;
 }
 
-.sf-label[data-toggle="collapse"] i {
+.nmc-label[data-toggle="collapse"] i {
     color: var(--accent);
     transition: transform .2s ease;
 }
 
-.sf-label[data-toggle="collapse"][aria-expanded="true"] i {
+.nmc-label[data-toggle="collapse"][aria-expanded="true"] i {
     transform: rotate(180deg);
 }
 
@@ -271,22 +271,22 @@ body {
 
 .well .radio:has(input:checked),
 .well .checkbox:has(input:checked) {
-    border-color: var(--sf-turquoise);
+    border-color: var(--nmc-turquoise);
 }
 
 .well .radio:has(input:checked) label,
 .well .checkbox:has(input:checked) label {
-    color: var(--sf-turquoise);
+    color: var(--nmc-turquoise);
 }
 
 .well .radio label,
 .well .checkbox label {
     align-items: center;
-    color: var(--sf-fg-dim);
+    color: var(--nmc-fg-dim);
     cursor: pointer;
     display: flex;
     font-size: .8rem;
-    font-weight: var(--sf-w-bold);
+    font-weight: var(--nmc-w-bold);
     letter-spacing: .08em;
     text-transform: uppercase;
     gap: .35rem;
@@ -315,7 +315,7 @@ body {
 }
 
 .ui-slider {
-    background: var(--sf-border);
+    background: var(--nmc-border);
     border: 0;
     height: 4px;
     margin: .8rem .35rem .25rem;
@@ -326,7 +326,7 @@ body {
 }
 
 .ui-slider .ui-slider-handle {
-    background: var(--sf-black);
+    background: var(--nmc-black);
     border: 2px solid var(--accent);
     border-radius: 0;
     height: 14px;
@@ -386,7 +386,7 @@ footer a {
 footer h4 {
     color: #fff;
     font-weight: 600;
-    letter-spacing: calc(.14em + var(--sf-ls-display));
+    letter-spacing: calc(.14em + var(--nmc-ls-display));
     margin: 0 0 .85rem;
     text-transform: uppercase;
 }
@@ -394,7 +394,7 @@ footer h4 {
 .footer-about strong,
 .footer-about span {
     display: block;
-    font-weight: var(--sf-w-regular);
+    font-weight: var(--nmc-w-regular);
     line-height: 1.8;
 }
 
