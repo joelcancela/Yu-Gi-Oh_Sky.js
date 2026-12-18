@@ -109,8 +109,9 @@ function edit_cards_data() {
 	for (var currentIteration = 0; currentIteration < cards_table.length; currentIteration++) {
 		cards_table[currentIteration][cards_table__key_quantity] = parseInt(cards_table[currentIteration][cards_table__key_quantity]);//Replace quantity by a number
 		cards_table[currentIteration][cards_table__key_atk] = parseATKorDEFValue(cards_table[currentIteration][cards_table__key_atk]);//Replace atk by a number
+		var originalDef = cards_table[currentIteration][cards_table__key_def];
 		cards_table[currentIteration][cards_table__key_def] = parseATKorDEFValue(cards_table[currentIteration][cards_table__key_def]);//Replace def by a number
-		if (isNaN(cards_table[currentIteration][cards_table__key_def])) {
+		if (originalDef == null || originalDef === "" || (isNaN(cards_table[currentIteration][cards_table__key_def]) && originalDef !== "?")) {
 			cards_table[currentIteration][cards_table__key_def] = DEF_NA;
 		}
 		cards_table[currentIteration][cards_table__key_level] = parseInt(cards_table[currentIteration][cards_table__key_level]);//Replace level by a number

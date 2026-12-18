@@ -269,7 +269,8 @@
             return regx.test(v)
         },
         bt: function (v1, v2) {
-            return (v1 === '?' ? Number(v2[0]) === 0 : (v1 >= v2[0] && v1 <= v2[1]))
+            var value = v1 === '?' ? 0 : v1;
+            return value >= v2[0] && value <= v2[1]
         }
     };
 
