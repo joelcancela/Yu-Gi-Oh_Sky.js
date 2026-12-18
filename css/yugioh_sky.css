@@ -16,10 +16,6 @@
     margin-top: 0;
 }
 
-.devicon-github-plain {
-    font-size: 1.33333333em;
-}
-
 .email-icon {
     display: inline;
     vertical-align: 0;
@@ -52,24 +48,6 @@ hr {
     margin-bottom: 0;
     padding-bottom: 10px;
     padding-top: 10px;
-}
-
-.search-icon {
-    background-color: transparent;
-    color: #222;
-    display: inline-block;
-    float: right;
-    font-size: 20px;
-    height: 14px;
-    line-height: 14px;
-    margin-top: -25px;
-    position: relative;
-    vertical-align: middle;
-    width: 28px;
-}
-
-.semibold {
-    font-weight: var(--nmc-w-bold);
 }
 
 .github {
@@ -130,7 +108,6 @@ body {
 
 .navbar-brand {
     color: var(--title) !important;
-    letter-spacing: calc(.01em + var(--nmc-ls-display));
 }
 
 .navbar-brand:hover,
@@ -168,12 +145,11 @@ body {
 
 .summary-label {
     color: var(--accent);
-    font-weight: var(--nmc-w-bold);
 }
 
 .summary-count {
     color: var(--ink);
-    font-size: 2.8rem;
+    font-size: 2rem;
     font-weight: var(--nmc-w-bold);
     line-height: 1;
     margin-top: .35rem;
@@ -203,6 +179,13 @@ body {
     color: var(--accent);
     font-family: FontAwesome;
     margin-top: -29px;
+    background-color: transparent;
+    float: right;
+    font-size: 20px;
+    height: 14px;
+    line-height: 14px;
+    position: relative;
+    width: 28px;
 }
 
 .search-icon::before {
@@ -226,7 +209,6 @@ body {
     color: var(--accent);
     content: "\f1de";
     font-family: FontAwesome;
-    font-size: .9rem;
 }
 
 .well {
@@ -285,10 +267,6 @@ body {
     color: var(--nmc-fg-dim);
     cursor: pointer;
     display: flex;
-    font-size: .8rem;
-    font-weight: var(--nmc-w-bold);
-    letter-spacing: .08em;
-    text-transform: uppercase;
     gap: .35rem;
     margin: 0;
     width: 100%;
@@ -309,7 +287,6 @@ body {
 }
 
 .slider-label {
-    color: var(--muted);
     display: block;
     margin-bottom: .55rem;
 }
@@ -385,22 +362,16 @@ footer a {
 
 footer h4 {
     color: #fff;
-    font-weight: 600;
-    letter-spacing: calc(.14em + var(--nmc-ls-display));
     margin: 0 0 .85rem;
-    text-transform: uppercase;
 }
 
 .footer-about strong,
 .footer-about span {
     display: block;
-    font-weight: var(--nmc-w-regular);
-    line-height: 1.8;
 }
 
 .footer-contact a {
     display: block;
-    line-height: 1.9;
     text-decoration: none;
 }
 
@@ -496,19 +467,5 @@ footer h4 {
         -o-transform: scale(2) !important; /* Opera */
         -webkit-transform: scale(2) !important; /* Safari and Chrome */
         margin-right: 0.5rem;
-    }
-
-    .search-icon {
-        background-color: transparent;
-        color: var(--accent);
-        display: inline-block;
-        float: right;
-        left: 0;
-        height: 14px;
-        line-height: 14px;
-        margin-top: -29px;
-        position: relative;
-        vertical-align: middle;
-        width: 28px;
     }
 }
